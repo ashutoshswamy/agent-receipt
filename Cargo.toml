@@ -1,0 +1,16 @@
+[package]
+name = "agent-receipt"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+description = "Prints a shareable receipt for an AI coding task"
+
+[dependencies]
+chrono = "0.4"
+resvg = { version = "0.50.0", default-features = false, features = ["text", "system-fonts"] }
+serde_json = "1"
+
+[profile.release]
+lto = true
+strip = true
